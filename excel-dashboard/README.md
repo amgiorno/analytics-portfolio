@@ -69,7 +69,7 @@ data.
 
 ## About Anne
 
-Data analyst in Bristol, TN. B.A. in Business Analytics (University of
+Data analyst in Bristol, TN. B.S. in Business Analytics (University of
 Phoenix, 2025), master's in Data Science in progress (University of
 Phoenix), Google Data Analytics Certificate. Background in hospitality
 operations, mortgage operations, and pharmacy billing.
