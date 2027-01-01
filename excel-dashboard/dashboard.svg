@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" font-family="Calibri, Arial, sans-serif">
+<rect width="1000" height="560" fill="#ffffff"/>
+<rect width="1000" height="64" fill="#1F3864"/>
+<text x="28" y="42" font-size="28" font-weight="bold" fill="#ffffff">Operations Sales Dashboard</text>
+<rect y="64" width="1000" height="30" fill="#0E7C7B"/>
+<text x="28" y="85" font-size="15" font-style="italic" fill="#ffffff">Four-location cafe group · Jan-Jun 2026 · Synthetic data · Anne Giorno</text>
+<rect x="28" y="116" width="220" height="86" fill="#D9E2F3" stroke="#B4C6E7"/>
+<text x="138" y="146" font-size="15" font-weight="bold" fill="#1F3864" text-anchor="middle">Net Sales</text>
+<text x="138" y="184" font-size="27" font-weight="bold" fill="#1F3864" text-anchor="middle">$857,372</text>
+<rect x="268" y="116" width="220" height="86" fill="#D9E2F3" stroke="#B4C6E7"/>
+<text x="378" y="146" font-size="15" font-weight="bold" fill="#1F3864" text-anchor="middle">Orders</text>
+<text x="378" y="184" font-size="27" font-weight="bold" fill="#1F3864" text-anchor="middle">74,920</text>
+<rect x="508" y="116" width="220" height="86" fill="#D9E2F3" stroke="#B4C6E7"/>
+<text x="618" y="146" font-size="15" font-weight="bold" fill="#1F3864" text-anchor="middle">Avg Order</text>
+<text x="618" y="184" font-size="27" font-weight="bold" fill="#1F3864" text-anchor="middle">$11.44</text>
+<rect x="748" y="116" width="220" height="86" fill="#D9E2F3" stroke="#B4C6E7"/>
+<text x="858" y="146" font-size="15" font-weight="bold" fill="#1F3864" text-anchor="middle">Labor %</text>
+<text x="858" y="184" font-size="27" font-weight="bold" fill="#1F3864" text-anchor="middle">25.2%</text>
+<text x="28" y="248" font-size="17" font-weight="bold" fill="#0E7C7B">Net Sales by Location</text>
+<text x="28" y="286" font-size="14">Downtown</text>
+<rect x="140" y="268" width="560" height="24" fill="#1F3864"/>
+<text x="710" y="286" font-size="14">$281,524</text>
+<text x="28" y="330" font-size="14">Riverside</text>
+<rect x="140" y="312" width="376" height="24" fill="#1F3864"/>
+<text x="526" y="330" font-size="14">$189,009</text>
+<text x="28" y="374" font-size="14">Airport</text>
+<rect x="140" y="356" width="464" height="24" fill="#1F3864"/>
+<text x="614" y="374" font-size="14">$233,429</text>
+<text x="28" y="418" font-size="14">Suburban</text>
+<rect x="140" y="400" width="305" height="24" fill="#1F3864"/>
+<text x="455" y="418" font-size="14">$153,410</text>
+<text x="28" y="478" font-size="17" font-weight="bold" fill="#0E7C7B">Monthly Net Sales</text>
+<polyline points="60,504 230,506 400,501 570,501 740,498 910,500" fill="none" stroke="#0E7C7B" stroke-width="3"/>
+<circle cx="60" cy="504" r="5" fill="#0E7C7B"/>
+<text x="60" y="556" font-size="13" text-anchor="middle">Jan</text>
+<circle cx="230" cy="506" r="5" fill="#0E7C7B"/>
+<text x="230" y="556" font-size="13" text-anchor="middle">Feb</text>
+<circle cx="400" cy="501" r="5" fill="#0E7C7B"/>
+<text x="400" y="556" font-size="13" text-anchor="middle">Mar</text>
+<circle cx="570" cy="501" r="5" fill="#0E7C7B"/>
+<text x="570" y="556" font-size="13" text-anchor="middle">Apr</text>
+<circle cx="740" cy="498" r="5" fill="#0E7C7B"/>
+<text x="740" y="556" font-size="13" text-anchor="middle">May</text>
+<circle cx="910" cy="500" r="5" fill="#0E7C7B"/>
+<text x="910" y="556" font-size="13" text-anchor="middle">Jun</text>
+</svg>
