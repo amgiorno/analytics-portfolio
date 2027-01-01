@@ -1,0 +1,60 @@
+{
+  "ownership": [
+    {
+      "owned_copies": 8,
+      "read_copies": 4,
+      "unread_copies": 3,
+      "recorded_spend_usd": 67.0,
+      "priced_copies": 7
+    }
+  ],
+  "genres": [
+    {
+      "name": "Fantasy",
+      "owned_copies": 5
+    },
+    {
+      "name": "Science fiction",
+      "owned_copies": 2
+    },
+    {
+      "name": "Mystery",
+      "owned_copies": 1
+    }
+  ],
+  "series_completion": [
+    {
+      "name": "The Lantern Chronicles",
+      "known_volume_count": 5,
+      "owned_volumes": 3
+    },
+    {
+      "name": "Distant Skies",
+      "known_volume_count": 3,
+      "owned_volumes": 2
+    }
+  ],
+  "missing_volumes": [
+    {
+      "series": "Distant Skies",
+      "volume_number": 3.0,
+      "title": "A Far Horizon"
+    },
+    {
+      "series": "The Lantern Chronicles",
+      "volume_number": 2.0,
+      "title": "Lantern at Dusk"
+    },
+    {
+      "series": "The Lantern Chronicles",
+      "volume_number": 4.0,
+      "title": "The Last Lantern"
+    }
+  ],
+  "duplicate_works": [
+    {
+      "title": "Lantern at Dawn",
+      "owned_copies": 2
+    }
+  ]
+}
